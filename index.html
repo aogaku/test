@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブロック崩し</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="panel">
+      <div class="panel__header">
+        <div>
+          <p class="eyebrow">Simple Browser Game</p>
+          <h1>ブロック崩し</h1>
+        </div>
+        <button id="restartButton" class="button" type="button">リスタート</button>
+      </div>
+
+      <div class="stats" aria-label="ゲーム情報">
+        <p>スコア: <span id="score">0</span></p>
+        <p>残機: <span id="lives">3</span></p>
+        <p>状態: <span id="status">スペースキーで開始</span></p>
+      </div>
+
+      <canvas
+        id="gameCanvas"
+        width="800"
+        height="520"
+        aria-label="ブロック崩しのゲーム画面"
+      ></canvas>
+
+      <div class="instructions">
+        <h2>操作方法</h2>
+        <ul>
+          <li><kbd>←</kbd> / <kbd>→</kbd> : パドル移動</li>
+          <li><kbd>Space</kbd> : ゲーム開始 / 一時停止の解除</li>
+          <li><kbd>R</kbd> : 最初からやり直し</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js"></script>
+</body>
+</html>
