@@ -2,6 +2,8 @@
 
 はじめてのWebサイトとして、ブラウザで遊べるシンプルなブロック崩しゲームを追加しました。
 
+公開URL: https://aogaku.github.io/test/
+
 ## 遊び方
 
 1. `index.html` をブラウザで開きます。
